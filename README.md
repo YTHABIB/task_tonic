@@ -1,6 +1,6 @@
 # task_tonic
 
-Plan your day, complete 6 tasks, earn rewards, and track your progress. Stay motivated and productive every day!.
+Plan your day, complete all tasks, earn rewards, and track your progress. Stay motivated and productive every day!
 
 ## Getting Started
 
